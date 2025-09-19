@@ -1,0 +1,69 @@
+[2025-09-18 00:09:04] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:09:04] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:10:33] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:10:33] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:13:45] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:13:45] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:14:36] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:14:36] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:14:43] [INFO ] [TC001_AccountRegistrationTest] - ******************************Statrting TC001 AccountRegistration Test******************************
+[2025-09-18 00:14:43] [INFO ] [TC001_AccountRegistrationTest] - Clicked on MyAccount Link
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Clicked on Registration Link
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - **User Information**
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered First Name
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered Second Name
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered Email Address
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered Telephone number
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered Password
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Entered Confirm Password
+[2025-09-18 00:14:44] [INFO ] [TC001_AccountRegistrationTest] - Clicked Privacy Policy
+[2025-09-18 00:14:45] [INFO ] [TC001_AccountRegistrationTest] - Clicked on Continue Button
+[2025-09-18 00:14:45] [INFO ] [TC001_AccountRegistrationTest] - Validating Expected Message
+[2025-09-18 00:14:45] [INFO ] [TC001_AccountRegistrationTest] - ******************************Statrting TC001 AccountRegistration Test******************************
+[2025-09-18 00:15:50] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\crossbrowsertesting.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:15:50] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\crossbrowsertesting.xml
+
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - ******************************Statrting TC001 AccountRegistration Test******************************
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - Clicked on MyAccount Link
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - Clicked on Registration Link
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - **User Information**
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - Entered First Name
+[2025-09-18 00:15:55] [INFO ] [TC001_AccountRegistrationTest] - Entered Second Name
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Entered Email Address
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Entered Telephone number
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Entered Password
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Entered Confirm Password
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Clicked Privacy Policy
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Clicked on Continue Button
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - Validating Expected Message
+[2025-09-18 00:15:56] [INFO ] [TC001_AccountRegistrationTest] - ******************************Statrting TC001 AccountRegistration Test******************************
+[2025-09-18 00:46:41] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:46:41] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:46:44] [INFO ] [TC002_LoginTest] - **********Statrting TC002 LoginPage Test**********
+[2025-09-18 00:47:28] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:47:28] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:47:31] [INFO ] [TC002_LoginTest] - **********Statrting TC002 LoginPage Test**********
+[2025-09-18 00:49:55] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:49:55] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:49:57] [INFO ] [TC002_LoginTest] - **********Statrting TC002 LoginPage Test**********
+[2025-09-18 00:57:11] [WARN ] [TestNGContentHandler] - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >" at the top of the suite file [C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml] otherwise TestNG may fail or not work as expected.
+[2025-09-18 00:57:12] [INFO ] [Utils] - [TestNG] Running:
+  C:\Users\22poo\OneDrive\Documents\SDET\Selenium\OpencartAutomation\master.xml
+
+[2025-09-18 00:57:15] [INFO ] [TC002_LoginTest] - **********Statrting TC002 LoginPage Test**********
+[2025-09-18 00:57:16] [INFO ] [TC002_LoginTest] - ********** Finished Login Page**********
